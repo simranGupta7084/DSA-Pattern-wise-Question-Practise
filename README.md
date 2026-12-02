@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0240-search-a-2d-matrix-ii](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0240-search-a-2d-matrix-ii) |
 | [0278-first-bad-version](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0278-first-bad-version) |
+| [0327-count-of-range-sum](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0327-count-of-range-sum) |
 | [0349-intersection-of-two-arrays](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0374-guess-number-higher-or-lower](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0374-guess-number-higher-or-lower) |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0217-contains-duplicate) |
 | [0239-sliding-window-maximum](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0239-sliding-window-maximum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0240-search-a-2d-matrix-ii) |
+| [0327-count-of-range-sum](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0327-count-of-range-sum) |
 | [0349-intersection-of-two-arrays](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0410-split-array-largest-sum](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0410-split-array-largest-sum) |
@@ -107,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0240-search-a-2d-matrix-ii](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0240-search-a-2d-matrix-ii) |
+| [0327-count-of-range-sum](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0327-count-of-range-sum) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0918-maximum-sum-circular-subarray](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0918-maximum-sum-circular-subarray) |
 ## Hash Table
@@ -322,4 +325,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0199-binary-tree-right-side-view](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0199-binary-tree-right-side-view) |
 | [0662-maximum-width-of-binary-tree](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0662-maximum-width-of-binary-tree) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [0327-count-of-range-sum](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0327-count-of-range-sum) |
+## Segment Tree
+|  |
+| ------- |
+| [0327-count-of-range-sum](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0327-count-of-range-sum) |
+## Merge Sort
+|  |
+| ------- |
+| [0327-count-of-range-sum](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0327-count-of-range-sum) |
+## Ordered Set
+|  |
+| ------- |
+| [0327-count-of-range-sum](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0327-count-of-range-sum) |
+## Treap
+|  |
+| ------- |
+| [0327-count-of-range-sum](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0327-count-of-range-sum) |
 <!---LeetCode Topics End-->
