@@ -166,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0071-simplify-path](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0071-simplify-path) |
 | [0084-largest-rectangle-in-histogram](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0084-largest-rectangle-in-histogram) |
 | [0143-reorder-list](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0234-palindrome-linked-list) |
@@ -217,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0049-group-anagrams](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0049-group-anagrams) |
+| [0071-simplify-path](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0071-simplify-path) |
 | [0076-minimum-window-substring](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0076-minimum-window-substring) |
 | [0151-reverse-words-in-a-string](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0151-reverse-words-in-a-string) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
