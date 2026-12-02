@@ -129,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0705-design-hashset](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0705-design-hashset) |
 | [0819-most-common-word](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0819-most-common-word) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
+| [1189-maximum-number-of-balloons](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/1189-maximum-number-of-balloons) |
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
 | [1590-make-sum-divisible-by-p](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/1590-make-sum-divisible-by-p) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/1679-max-number-of-k-sum-pairs) |
@@ -228,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0819-most-common-word](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0819-most-common-word) |
 | [1021-remove-outermost-parentheses](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1189-maximum-number-of-balloons](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/1189-maximum-number-of-balloons) |
 ## Backtracking
 |  |
 | ------- |
@@ -273,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0819-most-common-word](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0819-most-common-word) |
+| [1189-maximum-number-of-balloons](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/1189-maximum-number-of-balloons) |
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
 ## Hash Function
 |  |
