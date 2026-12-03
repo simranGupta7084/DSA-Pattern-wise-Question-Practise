@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0240-search-a-2d-matrix-ii) |
 | [0275-h-index-ii](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0275-h-index-ii) |
 | [0327-count-of-range-sum](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0327-count-of-range-sum) |
+| [0347-top-k-frequent-elements](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0410-split-array-largest-sum](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0410-split-array-largest-sum) |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0240-search-a-2d-matrix-ii](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0240-search-a-2d-matrix-ii) |
 | [0327-count-of-range-sum](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0327-count-of-range-sum) |
+| [0347-top-k-frequent-elements](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0347-top-k-frequent-elements) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0918-maximum-sum-circular-subarray](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0918-maximum-sum-circular-subarray) |
 ## Hash Table
@@ -123,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0076-minimum-window-substring) |
 | [0146-lru-cache](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0146-lru-cache) |
 | [0217-contains-duplicate](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0217-contains-duplicate) |
+| [0347-top-k-frequent-elements](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0383-ransom-note](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0383-ransom-note) |
@@ -162,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0217-contains-duplicate) |
+| [0347-top-k-frequent-elements](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0532-k-diff-pairs-in-an-array) |
@@ -206,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0239-sliding-window-maximum) |
+| [0347-top-k-frequent-elements](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0347-top-k-frequent-elements) |
 | [0658-find-k-closest-elements](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0658-find-k-closest-elements) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 ## Recursion
@@ -278,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0383-ransom-note) |
 | [0819-most-common-word](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0819-most-common-word) |
 | [1189-maximum-number-of-balloons](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/1189-maximum-number-of-balloons) |
@@ -357,4 +363,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0327-count-of-range-sum](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0327-count-of-range-sum) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
