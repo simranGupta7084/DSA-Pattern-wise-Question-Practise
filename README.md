@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0875-koko-eating-bananas](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1760-minimum-limit-of-balls-in-a-bag](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/1760-minimum-limit-of-balls-in-a-bag) |
 | [1901-find-a-peak-element-ii](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/1901-find-a-peak-element-ii) |
 ## Interactive
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1019-next-greater-node-in-linked-list](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/1019-next-greater-node-in-linked-list) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
 | [1590-make-sum-divisible-by-p](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/1590-make-sum-divisible-by-p) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/1679-max-number-of-k-sum-pairs) |
@@ -110,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0240-search-a-2d-matrix-ii) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1901-find-a-peak-element-ii](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/1901-find-a-peak-element-ii) |
 ## Divide and Conquer
 |  |
@@ -177,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0658-find-k-closest-elements](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0658-find-k-closest-elements) |
 | [0692-top-k-frequent-words](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0692-top-k-frequent-words) |
 | [0973-k-closest-points-to-origin](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0973-k-closest-points-to-origin) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/1679-max-number-of-k-sum-pairs) |
 ## Stack
 |  |
@@ -222,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0692-top-k-frequent-words](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0692-top-k-frequent-words) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [0973-k-closest-points-to-origin](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0973-k-closest-points-to-origin) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 ## Recursion
 |  |
 | ------- |
