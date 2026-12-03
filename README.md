@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0875-koko-eating-bananas](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0875-koko-eating-bananas) |
 | [0918-maximum-sum-circular-subarray](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0918-maximum-sum-circular-subarray) |
 | [0962-maximum-width-ramp](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0962-maximum-width-ramp) |
+| [0973-k-closest-points-to-origin](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0973-k-closest-points-to-origin) |
 | [1004-max-consecutive-ones-iii](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1019-next-greater-node-in-linked-list](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/1019-next-greater-node-in-linked-list) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0069-sqrtx) |
+| [0973-k-closest-points-to-origin](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0973-k-closest-points-to-origin) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -117,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0347-top-k-frequent-elements) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0918-maximum-sum-circular-subarray](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0918-maximum-sum-circular-subarray) |
+| [0973-k-closest-points-to-origin](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0973-k-closest-points-to-origin) |
 ## Hash Table
 |  |
 | ------- |
@@ -173,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0532-k-diff-pairs-in-an-array](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0658-find-k-closest-elements](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0658-find-k-closest-elements) |
 | [0692-top-k-frequent-words](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0692-top-k-frequent-words) |
+| [0973-k-closest-points-to-origin](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0973-k-closest-points-to-origin) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/1679-max-number-of-k-sum-pairs) |
 ## Stack
 |  |
@@ -217,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0658-find-k-closest-elements](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0658-find-k-closest-elements) |
 | [0692-top-k-frequent-words](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0692-top-k-frequent-words) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
+| [0973-k-closest-points-to-origin](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0973-k-closest-points-to-origin) |
 ## Recursion
 |  |
 | ------- |
@@ -378,8 +383,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0347-top-k-frequent-elements) |
+| [0973-k-closest-points-to-origin](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0973-k-closest-points-to-origin) |
 ## Trie
 |  |
 | ------- |
 | [0692-top-k-frequent-words](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0692-top-k-frequent-words) |
+## Geometry
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0973-k-closest-points-to-origin) |
+## K-D Tree
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0973-k-closest-points-to-origin) |
 <!---LeetCode Topics End-->
