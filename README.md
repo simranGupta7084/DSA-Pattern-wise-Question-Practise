@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0503-next-greater-element-ii) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0658-find-k-closest-elements](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0658-find-k-closest-elements) |
+| [0692-top-k-frequent-words](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0692-top-k-frequent-words) |
 | [0705-design-hashset](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0705-design-hashset) |
 | [0739-daily-temperatures](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0739-daily-temperatures) |
 | [0819-most-common-word](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0819-most-common-word) |
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0424-longest-repeating-character-replacement](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0424-longest-repeating-character-replacement) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0532-k-diff-pairs-in-an-array) |
+| [0692-top-k-frequent-words](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0692-top-k-frequent-words) |
 | [0705-design-hashset](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0705-design-hashset) |
 | [0819-most-common-word](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0819-most-common-word) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
@@ -170,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0658-find-k-closest-elements](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0658-find-k-closest-elements) |
+| [0692-top-k-frequent-words](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0692-top-k-frequent-words) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/1679-max-number-of-k-sum-pairs) |
 ## Stack
 |  |
@@ -212,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0239-sliding-window-maximum) |
 | [0347-top-k-frequent-elements](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0347-top-k-frequent-elements) |
 | [0658-find-k-closest-elements](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0658-find-k-closest-elements) |
+| [0692-top-k-frequent-words](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0692-top-k-frequent-words) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 ## Recursion
 |  |
@@ -235,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0402-remove-k-digits](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0402-remove-k-digits) |
 | [0424-longest-repeating-character-replacement](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0424-longest-repeating-character-replacement) |
 | [0443-string-compression](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0443-string-compression) |
+| [0692-top-k-frequent-words](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0692-top-k-frequent-words) |
 | [0819-most-common-word](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0819-most-common-word) |
 | [1021-remove-outermost-parentheses](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -285,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0383-ransom-note) |
+| [0692-top-k-frequent-words](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0692-top-k-frequent-words) |
 | [0819-most-common-word](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0819-most-common-word) |
 | [1189-maximum-number-of-balloons](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/1189-maximum-number-of-balloons) |
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
@@ -367,8 +373,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0347-top-k-frequent-elements) |
+| [0692-top-k-frequent-words](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0692-top-k-frequent-words) |
 ## Quickselect
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0347-top-k-frequent-elements) |
+## Trie
+|  |
+| ------- |
+| [0692-top-k-frequent-words](https://github.com/simranGupta7084/DSA-Pattern-wise-Question-Practise/tree/master/0692-top-k-frequent-words) |
 <!---LeetCode Topics End-->
